@@ -39,7 +39,7 @@ Die Grundlage für das Musikstück bilden drei voneinander unabhängige Melodien
 <tr>
  <td>Tonlänge</td>
  <td>X</td>
- <td>Ganze bis Sechszehntel</td>
+ <td>Ganze bis Sechzehntel</td>
 <tr>
 <tr>
  <td>Modulation</td>
