@@ -4,7 +4,7 @@ Die Grundlage für das Musikstück bilden drei voneinander unabhängige Melodien
 <tr>
  <th>Parameter</th>
  <th>Wird das im Paper genutzt?</th>
- <th>Einschränkungen</th>
+ <th>Einschränkung</th>
 <tr>
 <tr>
  <td>Tongeschlecht</td>
