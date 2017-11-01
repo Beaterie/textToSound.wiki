@@ -52,6 +52,16 @@ Die Grundlage für das Musikstück bilden drei voneinander unabhängige Melodien
  <td></td>
 <tr>
 <tr>
+ <td>Gesang</td>
+ <td>O</td>
+ <td></td>
+<tr>
+<tr>
+ <td>(Umgebungs-)Geräusche</td>
+ <td>O</td>
+ <td></td>
+<tr>
+<tr>
  <td>...</td>
  <td></td>
  <td></td>
