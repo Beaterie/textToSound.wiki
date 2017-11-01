@@ -37,7 +37,7 @@ Die Grundlage für das Musikstück bilden drei voneinander unabhängige Melodien
  <td>nur Piano</td>
 <tr>
 <tr>
- <td>Tonlänge</td>
+ <td>Tondauer</td>
  <td>X</td>
  <td>Ganze bis Sechzehntel</td>
 <tr>
