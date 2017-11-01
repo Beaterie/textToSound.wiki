@@ -1,0 +1,59 @@
+Die Grundlage für das Musikstück bilden drei voneinander unabhängige Melodien.
+
+<table>
+<tr>
+ <th>Parameter</th>
+ <th>Wird das im Paper genutzt?</th>
+ <th>Einschränkungen</th>
+<tr>
+<tr>
+ <td>Tongeschlecht</td>
+ <td>X</td>
+ <td>nur C-Dur & C-Moll</td>
+<tr>
+<tr>
+ <td>Tempo</td>
+ <td>X</td>
+ <td>nur 40-180 bpm</td>
+<tr>
+<tr>
+ <td>Takt</td>
+ <td>X</td>
+ <td>nur 4/4</td>
+<tr>
+<tr>
+ <td>Rhythmik</td>
+ <td>O</td>
+ <td>willkürlich/nicht vorgegeben</td>
+<tr>
+<tr>
+ <td>Tonhöhe/Tonspanne</td>
+ <td>X</td>
+ <td>pro Melodie eine Tonspanne (Oktave)</td>
+<tr>
+<tr>
+ <td>Instrumentierung</td>
+ <td>O</td>
+ <td>nur Piano</td>
+<tr>
+<tr>
+ <td>Tonlänge</td>
+ <td>X</td>
+ <td>Ganze bis Sechszehntel</td>
+<tr>
+<tr>
+ <td>Modulation</td>
+ <td>O</td>
+ <td></td>
+<tr>
+<tr>
+ <td>Dynamik</td>
+ <td>O</td>
+ <td></td>
+<tr>
+<tr>
+ <td>...</td>
+ <td></td>
+ <td></td>
+<tr>
+</table>
