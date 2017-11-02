@@ -67,3 +67,16 @@ Die Grundlage für das Musikstück bilden drei voneinander unabhängige Melodien
  <td></td>
 <tr>
 </table>
+
+# Ausbau des Papers
+
+Folgende Punkte sind Ideen, wie man Inhalte des Papers verbessern oder ergänzen kann:
+* neue Instrumentierung (Perkussionsinstrumente, Streicher, ...)
+* Personifizierung (Person entspricht Instrument)
+* Themenverarbeitung (Leitthemen, musikalische Motive)
+* Szenenuntermalung
+* Widerspiegeln einer Handlung
+* kulturelle/historische Unterschiede in die Musik miteinbeziehen (Instrumentierung, Rhythmik)
+* Umgebungsgeräusche
+* Rhythmen vorgeben (Swing, ...)
+* mehr Tongeschlechter (Dur, Moll, Dorisch (mittelalterlich), Ionisch, Äolisch, ...)
