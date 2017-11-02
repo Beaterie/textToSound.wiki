@@ -14,7 +14,7 @@ Die Grundlage für das Musikstück bilden drei voneinander unabhängige Melodien
 <tr>
  <td>Tempo</td>
  <td>X</td>
- <td>nur 40-180 bpm</td>
+ <td>nur 40-180 bpm, keine Tempoveränderungen</td>
 <tr>
 <tr>
  <td>Takt</td>
