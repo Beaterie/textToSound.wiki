@@ -67,6 +67,11 @@ Die Grundlage für das Musikstück bilden drei voneinander unabhängige Melodien
  <td>unstrukturiert (ohne Bezüge zur Harmonielehre)</td>
 <tr>
 <tr>
+ <td>Effekte (Hall, Echo, ...)</td>
+ <td>O</td>
+ <td></td>
+<tr>
+<tr>
  <td>...</td>
  <td></td>
  <td></td>
