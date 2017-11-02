@@ -90,3 +90,4 @@ Folgende Punkte sind Ideen, wie man Inhalte des Papers verbessern oder ergänzen
 * Umgebungsgeräusche
 * Rhythmen vorgeben (Swing, ...)
 * mehr Tongeschlechter (Dur, Moll, Dorisch (mittelalterlich), Ionisch, Äolisch, ...)
+* synthetisch erstellte Klänge (Umgebungsgeräusche)
