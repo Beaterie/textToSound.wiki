@@ -85,7 +85,7 @@ Folgende Punkte sind Ideen, wie man Inhalte des Papers verbessern oder ergänzen
 * Personifizierung (Person entspricht Instrument)
 * Themenverarbeitung (Leitthemen, musikalische Motive)
 * Szenenuntermalung
-* Widerspiegeln einer Handlung
+* Widerspiegeln einer Handlung, stärkere semantische Analyse notwendig
 * kulturelle/historische Unterschiede in die Musik miteinbeziehen (Instrumentierung, Rhythmik)
 * Umgebungsgeräusche
 * Rhythmen vorgeben (Swing, ...)
