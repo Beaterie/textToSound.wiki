@@ -62,6 +62,11 @@ Die Grundlage für das Musikstück bilden drei voneinander unabhängige Melodien
  <td></td>
 <tr>
 <tr>
+ <td>Akkorde</td>
+ <td>X</td>
+ <td>unstrukturiert (ohne Bezüge zur Harmonielehre)</td>
+<tr>
+<tr>
  <td>...</td>
  <td></td>
  <td></td>
