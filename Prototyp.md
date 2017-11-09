@@ -8,7 +8,7 @@
 
 Erkennung Personen/Emotionen/Umgebung: **Stanford NLP**
 
-Erzeugung Geräuschkulisse: **AuMe** (http://audiometaphor.ca)
+Erkennung und Erzeugung Geräuschkulisse: **AuMe** (http://audiometaphor.ca)
 
 Erzeugung Midi-Files: **JFugue**
 
