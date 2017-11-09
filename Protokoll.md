@@ -16,12 +16,15 @@
 * Peter und der Wolf-Generator
 * Größe des Abtastintervalls
 * Wortanzahl gibt Taktanzahl vor - erstes Mapping entwerfen
+* Projekt in Diagramm darstellen
 
 ## Prototyp
 
 **Märchen**
 
 **Wetter, Tiere**
+
+****
 
 
 
