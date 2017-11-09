@@ -17,6 +17,12 @@
 * Größe des Abtastintervalls
 * Wortanzahl gibt Taktanzahl vor - erstes Mapping entwerfen
 
+## Prototyp
+
+**Märchen**
+
+**Wetter, Tiere**
+
 
 
 # Donnerstag, 02.11.2017
