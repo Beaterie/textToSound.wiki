@@ -15,6 +15,7 @@
     * Charaktere basierend auf Namenserkennung
 * Peter und der Wolf-Generator
 * Größe des Abtastintervalls
+* Wortanzahl gibt Taktanzahl vor
 
 
 
