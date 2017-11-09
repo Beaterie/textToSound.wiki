@@ -4,7 +4,9 @@
 * Satie-Szene in _Der bunte Schleier_
 * Kontaktaufnahme mit AuMe-Schöpfern
 * Frage nach Klangherstellung: synthetisch erzeugt oder datenbankbasiert?
-* Stanford NLP, UIMA-Implementierung (Weis-Tutorial)
+* Stanford NLP, UIMA-Implementierung (Weis-Tutorial), Problematik: erkennt nur Namen, keine Personen direkt
+* Immer den Gedanken des Gesamtkonzeptes im Hinterkopf behalten.
+* Von Midi zu Sound: DAW-Anbindung möglich?
 
 
 # Donnerstag, 02.11.2017
