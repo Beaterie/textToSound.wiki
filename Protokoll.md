@@ -13,6 +13,7 @@
 * Nutzung von Samples aus _Peter und der Wolf_
 * Was ist möglich:
     * Charaktere basierend auf Namenserkennung
+* Peter und der Wolf-Generator
 
 
 
