@@ -1,17 +1,20 @@
 # Donnerstag, 09.11.2017
 
-## Gedankenprotokoll
+## Stundenprotokoll
 * Satie-Szene in _Der bunte Schleier_
 * Kontaktaufnahme mit AuMe-Schöpfern
 * Frage nach Klangherstellung: synthetisch erzeugt oder datenbankbasiert?
 * Stanford NLP, UIMA-Implementierung (Weis-Tutorial), Problematik: erkennt nur Namen, keine Personen direkt
 * Immer den Gedanken des Gesamtkonzeptes im Hinterkopf behalten.
 * Von Midi zu Sound: DAW-Anbindung möglich durch Parameterübergabe?
+* drei Blöcke: Textanalyse, Mapping, Sound
+* Textanalyse über Vokabular oder MachineLearning
+* Erkennung von Negation möglich?
 
 
 # Donnerstag, 02.11.2017
 
-## Gedankenprotokoll
+## Stundenprotokoll
 * AuMe (http://audiometaphor.ca)
 * Vorgehensweise für Prototypen: abstrakt/universell
 * Soundscape-Thematik
