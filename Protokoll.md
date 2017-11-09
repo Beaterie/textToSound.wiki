@@ -10,6 +10,10 @@
 * drei Blöcke: Textanalyse, Mapping, Sound
 * Textanalyse über Vokabular oder MachineLearning
 * Erkennung von Negation möglich?
+* Nutzung von Samples aus _Peter und der Wolf_
+* Was ist möglich:
+    * Charaktere basierend auf Namenserkennung
+
 
 
 # Donnerstag, 02.11.2017
