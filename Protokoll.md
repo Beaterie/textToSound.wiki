@@ -13,7 +13,7 @@
 * Nutzung von Samples aus _Peter und der Wolf_
 * Was ist möglich:
     * Charaktere basierend auf Namenserkennung
-* Peter und der Wolf-Generator
+* **_Peter und der Wolf_-Generator**
 * Größe des Abtastintervalls
 * Wortanzahl gibt Taktanzahl vor - erstes Mapping entwerfen
 * Projekt in Diagramm darstellen
@@ -22,7 +22,7 @@
 
 **Märchen**
 
-**Wetter, Tiere**
+**Wetter, Tiere, Menschen**
 
 ****
 
