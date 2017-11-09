@@ -1,10 +1,10 @@
 # Donnerstag, 09.11.2017
 
 ## Gedankenprotokoll
-* Satie-Szene ind _Der bunte Schleier_
+* Satie-Szene in _Der bunte Schleier_
 * Kontaktaufnahme mit AuMe-Schöpfern
 * Frage nach Klangherstellung: synthetisch erzeugt oder datenbankbasiert?
-* 
+* Stanford NLP, UIMA-Implementierung (Weis-Tutorial)
 
 
 # Donnerstag, 02.11.2017
