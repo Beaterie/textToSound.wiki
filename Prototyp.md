@@ -1,14 +1,13 @@
-1. Grundlage **Märchen/kurze Geschichten**
-2. Textanalyse:
-   * Erkennung handelnder Personen (Protagonist, Antagonist)
-   * Einteilung in Abschnitte (Kapitel ?)
-   * pro Abschnitt Emotions- und Umgebungsanalyse (für Musik und Geräuschkulisse)
-3. auf Basis gewonnener Parameter Midi-File generieren
+1. Grundlage: Märchen/kurze Geschichten
+2. Textanalyse: Erkennung der `Menschen` und `Tiere`
+3. Musikerzeugung: Midi-File mit Themen zu einzelnen `Menschen` und `Tieren`
+
 
 
 Erkennung Personen/Emotionen/Umgebung: **Stanford NLP**
-
-Erkennung und Erzeugung Geräuschkulisse: **AuMe** (http://audiometaphor.ca)
-
 Erzeugung Midi-Files: **JFugue**
+
+***
+Später: Erkennung und Erzeugung Geräuschkulisse: **AuMe** (http://audiometaphor.ca)
+
 
