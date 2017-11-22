@@ -5,6 +5,7 @@
 
 
 Erkennung Personen/Emotionen/Umgebung: **Stanford NLP**
+
 Erzeugung Midi-Files: **JFugue**
 
 ***
