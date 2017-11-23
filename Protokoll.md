@@ -9,6 +9,8 @@
   * Tode
   * Waffen
   * Umgebung/Orte
+  * Emotionen
+  * Charaktereigenschaften (gut/böse/Unschuld/Alter)
 * Classifier + XML-Auswertung
 * Laufzeitoptimierung
 * statt Zufall erhöhte Parameteraufnahme
