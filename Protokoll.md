@@ -1,3 +1,28 @@
+# Donnerstag, 23.11.2017
+
+## Stundenprotokoll
+* Besprechung des ersten Prototypen
+* Weitere Input-Parameter:
+  * Wetter
+  * Tageszeit
+  * Nahrungsaufnahme
+  * Tode
+  * Waffen
+  * Umgebung/Orte
+* Classifier + XML-Auswertung
+* Laufzeitoptimierung
+* statt Zufall erhöhte Parameteraufnahme
+* Aufgabenverteilung konkret festhalten
+* Schnittstellenbeschreibung für Import und Export
+* verschiedene Klangwerkzeuge testen
+
+Zielstellung für nächste Stunde:
+* Parametererweiterung
+
+****
+
+
+
 # Donnerstag, 09.11.2017
 
 ## Stundenprotokoll
@@ -22,7 +47,7 @@
 
 **Märchen**
 
-**Wetter, Tiere, Menschen**
+**Wetter, Tode, Tiere, Menschen**
 
 ****
 
