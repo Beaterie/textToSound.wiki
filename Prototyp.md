@@ -1,6 +1,6 @@
 1. Grundlage: Märchen/kurze Geschichten
 2. Textanalyse: Erkennung der `Menschen` und `Tiere`
-3. Musikerzeugung: Midi-File mit Themen zu einzelnen `Menschen` und `Tieren`
+3. Musikerzeugung: Midi-File mit simpler Melodie zu `Mensch` und `Tier`
 
 
 
