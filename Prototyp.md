@@ -16,6 +16,9 @@
 * `Wetter` wird durch Geräusche aus einer (selbsterstellten) Bibliothek als Atmosphäre eingebunden.
   * Wir filtern Wetterbegriffe über ein `Lexikon`.
 
+**Isabell:**
+* Forschung: Anpassungen der `Stanford NLP-Classifier` für Namenserkennung
+
 ***
 
 ### Erweiterungen für zweite Iteration:
