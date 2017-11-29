@@ -1,5 +1,4 @@
-# neu
-## 28.11.2017
+# 28.11.2017
 
 * Jedes Tier hat ein eigenes Thema, das wenige Takte lang ist.
   * Pro Tier wird eine eigene Definition für das Thema benötigt.
@@ -12,7 +11,7 @@
 
 
 
-# alt
+## alt
 
 1. Grundlage: Märchen/kurze Geschichten
 2. Textanalyse: Erkennung der `Menschen` und `Tiere`
