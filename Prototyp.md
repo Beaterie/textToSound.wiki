@@ -13,7 +13,7 @@
 * Die `Wortanzahl` des Textes definiert die Anzahl der `Sektionen`. (Bsp. 500 Wörter = 10 Sektionen, 1000 Wörter = 12 Sektionen, ...)
 
 **Jiani:**
-* `Wetter` wird durch Geräusche aus einer (selbsterstellten) Bibliothek als Atmosphäre eingebunden.
+* `Wetter` und `Umgebung` werden durch Geräusche aus einer (selbsterstellten) Bibliothek als Atmosphäre eingebunden.
   * Wir filtern Wetterbegriffe über ein `Lexikon`.
 
 **Isabell:**
@@ -24,7 +24,7 @@
 ### Erweiterungen für zweite Iteration:
 * Erweitern der Übergabeparameter durch das Einbinden von `Toden, Nahrungsaufnahme, Waffen, Emotionen, Charaktereigenschaften, Tageszeiten`.
 * `Grundmelodie`, die immer ertönt und untermalt.
-* `Orte und Umgebung` werden wie das `Wetter` auch eingebunden.
+* `Orte` werden wie `Wetter` und `Umgebung` eingebunden.
 
 ***
 
