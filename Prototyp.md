@@ -18,6 +18,8 @@
 
 **Isabell:**
 * Forschung: Anpassungen der `Stanford NLP-Classifier` für Namenserkennung
+* Erkennung der `Stimmung/Gefühlslage` mithilfe einer Bibliothek/eines Lexikons
+  * mögliche Bibliothek: NRC Word-Emotion Association Lexicon
 
 ***
 
