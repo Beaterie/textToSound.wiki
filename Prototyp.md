@@ -1,12 +1,14 @@
 # 28.11.2017
 
-* Jedes Tier hat ein eigenes Thema, das wenige Takte lang ist.
-  * Pro Tier wird eine eigene Definition für das Thema benötigt.
-  * Jedem Tier wird ein eigenes Instrument zugewiesen.
+## Prototyp mit fünf Tiermelodien: Wolf, Fuchs, Vogel, Frosch, Pferd
+
+* Jedes Tier hat ein eigenes Thema, das zwei Takte lang ist.
+  * Für jedes Tier wird eine eigene Definition für das Thema benötigt.
+  * Jedem Tier wird ein eigenes Instrument zugewiesen. (zuerst alles Midi/Theorie)
   * Wir bleiben auf kompositorischer Ebene (keine Klangsynthese).
 * Die Themen werden dem Auftreten des jeweiligen Tieres entsprechend im Stück erscheinen.
 * Wetter, Orte und Umgebung werden durch Geräusche aus einer (selbsterstellten) Bibliothek als Atmosphäre eingebunden.
-* 
+* Die Wortanzahl des Textes definiert die Anzahl der Sektionen. (Bsp. 500 Wörter = 10 Sektionen, 1000 Wörter = 12 Sektionen, ...)
 
 
 
