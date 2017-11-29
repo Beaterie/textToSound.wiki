@@ -11,6 +11,9 @@
 * `Wetter, Orte und Umgebung` werden durch Geräusche aus einer (selbsterstellten) Bibliothek als Atmosphäre eingebunden.
   * Wir filtern diese drei über ein `Lexikon`.
 
+Erweiterungen:
+* 
+
 ****
 
 ## alt
