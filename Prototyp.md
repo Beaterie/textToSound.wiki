@@ -3,6 +3,7 @@
 ## Prototyp mit fünf Tiermelodien: Wolf, Fuchs, Vogel, Frosch, Pferd
 
 Erste Iteration (bis 14.12.2017):
+
 **Josef:**
 * Jedes `Tier` hat ein `eigenes Thema`, das `zwei Takte` lang ist.
   * Für jedes Tier wird eine `eigene Definition` für das Thema geschrieben.
