@@ -2,7 +2,7 @@
 
 ## Prototyp mit fünf Tiermelodien: Wolf, Fuchs, Vogel, Frosch, Pferd
 
-Erste Iteration (bis 14.12.2017):
+### Erste Iteration (bis 14.12.2017):
 
 **Josef:**
 * Jedes `Tier` hat ein `eigenes Thema`, das `zwei Takte` lang ist.
@@ -18,7 +18,7 @@ Erste Iteration (bis 14.12.2017):
 
 ***
 
-Erweiterungen für zweite Iteration:
+### Erweiterungen für zweite Iteration:
 * `Grundmelodie`, die immer ertönt und untermalt.
 * `Orte und Umgebung` werden wie das `Wetter` auch eingebunden.
 
