@@ -19,6 +19,7 @@
 ***
 
 ### Erweiterungen für zweite Iteration:
+* Erweitern der Übergabeparameter durch das Einbinden von `Toden, Nahrungsaufnahme, Waffen, Emotionen, Charaktereigenschaften, Tageszeiten`.
 * `Grundmelodie`, die immer ertönt und untermalt.
 * `Orte und Umgebung` werden wie das `Wetter` auch eingebunden.
 
