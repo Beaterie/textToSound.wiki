@@ -41,7 +41,7 @@ Außerdem aus dem Tier-Lexikon, übernommen als Übergabeparameter zur Erzeugung
  <tr>
   <th>Tier</th>
   <th>Größe (0-10)</th>
-  <th>Charakter (Boolean) 0=Gut, 1=Böse</th>
+  <th>Charakter (0=Gut, 1=Böse)</th>
  </tr>
  <tr>
   <td>Wolf</td>
@@ -59,6 +59,11 @@ Außerdem aus dem Tier-Lexikon, übernommen als Übergabeparameter zur Erzeugung
   <td>0</td>
  </tr>
 </table>
+
+***
+
+Parameter zur Erzeugung der Grundmelodie:
+* Emotionsvektoren pro Sektion (siehe oben)
 
 ***
 
