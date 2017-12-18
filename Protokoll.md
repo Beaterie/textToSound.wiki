@@ -1,3 +1,13 @@
+# Montag, 18.12.2017
+
+## Protokoll
+
+* fehlt in der Analyse:
+  * Charaktere/Berufe/Titel (Lexikon fehlt)
+  * Erkennung von Wortkombinationen (´Königssohn´)
+
+
+
 # Donnerstag, 23.11.2017
 
 ## Stundenprotokoll
