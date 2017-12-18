@@ -1,8 +1,6 @@
 # neuer Prototyp
 
-* Emotionsdetektion über gesamten Text.
-
-Gewonnene Parameter:
+1. Gewonnene Parameter:
 
 <table>
  <tr>
@@ -36,7 +34,7 @@ Gewonnene Parameter:
 
 ***
 
-Außerdem aus dem Tier-Lexikon, übernommen als Übergabeparameter zur Erzeugung des jeweiligen, musikalischen Themas:
+2. Außerdem aus dem Tier-Lexikon, übernommen als Übergabeparameter zur Erzeugung des jeweiligen, musikalischen Themas:
 <table>
  <tr>
   <th>Tier</th>
@@ -62,7 +60,7 @@ Außerdem aus dem Tier-Lexikon, übernommen als Übergabeparameter zur Erzeugung
 
 ***
 
-Parameter zur Erzeugung der Grundmelodie:
+3. Parameter zur Erzeugung der Grundmelodie:
 * Emotionsvektoren pro Sektion (siehe oben)
 
 ***
