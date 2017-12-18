@@ -7,7 +7,8 @@ Gewonnene Parameter:
 <table>
  <tr>
   <th>Sektion</th>
-  <th>Emotionsvektor (Anger, Anticipation, Disgust, Fear, Joy, Sadness, Surprise, Trust, Positiv, Negativ)</th>
+  <th>Emotionsvektor mit Summen (Anger, Anticipation, Disgust, Fear, Joy, Sadness, Surprise, Trust, Positiv, Negativ)</th>
+  <th>Umgebungsvektor mit Booleans (..) </th>
   <th>Tier A, Anzahl an Erwähnungen</th>
   <th>Tier B, Anzahl an Erwähnungen</th>
   <th>Tier C, Anzahl an Erwähnungen</th>
@@ -16,6 +17,7 @@ Gewonnene Parameter:
  <tr>
   <td>1</td>
   <td>(10, 4, 3, 39, 14, 6, 9, 15, 23, 17)</td>
+  <td>(0, 0, 1, 0, 1, 0, 0, ..)</td>
   <td>3</td>
   <td>0</td>
   <td>1</td>
@@ -24,6 +26,7 @@ Gewonnene Parameter:
  <tr>
   <td>2</td>
   <td>(9, 0, 20, 1, 3, 50, 3, 0, 11, 12)</td>
+  <td>(1, 0, 0, 0, 1, 1, 0, ..)</td>
   <td>3</td>
   <td>0</td>
   <td>1</td>
