@@ -10,6 +10,7 @@
   <th>Tier A, Anzahl an Erwähnungen</th>
   <th>Tier B, Anzahl an Erwähnungen</th>
   <th>Tier C, Anzahl an Erwähnungen</th>
+  <th>Name A, Anzahl an Erwähnungen</th>
   <th>...</th>
  </tr>
  <tr>
@@ -19,15 +20,17 @@
   <td>3</td>
   <td>0</td>
   <td>1</td>
+  <td>2</td>
   <td>...</td>
  </tr>
  <tr>
   <td>2</td>
   <td>(9, 0, 20, 1, 3, 50, 3, 0, 11, 12)</td>
   <td>(1, 0, 0, 0, 1, 1, 0, ..)</td>
-  <td>3</td>
-  <td>0</td>
   <td>1</td>
+  <td>5</td>
+  <td>0</td>
+  <td>0</td>
   <td>...</td>
  </tr>
 </table>
