@@ -34,6 +34,30 @@ Gewonnene Parameter:
  </tr>
 </table>
 
+<table>
+ <tr>
+  <th>Tier</th>
+  <th>Größe (0-10)</th>
+  <th>Charakter (Boolean) 0=Gut, 1=Böse</th>
+ </tr>
+ <tr>
+  <td>Wolf</td>
+  <td>6</td>
+  <td>1</td>
+ </tr>
+ <tr>
+  <td>Ente</td>
+  <td>3</td>
+  <td>0</td>
+ </tr>
+ <tr>
+  <td>Biene</td>
+  <td>0</td>
+  <td>0</td>
+ </tr>
+</table>
+
+
 # 28.11.2017
 
 ## Prototyp mit fünf Tiermelodien: Wolf, Fuchs, Vogel, Frosch, Pferd
