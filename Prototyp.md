@@ -34,6 +34,9 @@ Gewonnene Parameter:
  </tr>
 </table>
 
+***
+
+Außerdem aus dem Tier-Lexikon, übernommen als Übergabeparameter zur Erzeugung des jeweiligen, musikalischen Themas:
 <table>
  <tr>
   <th>Tier</th>
@@ -57,6 +60,7 @@ Gewonnene Parameter:
  </tr>
 </table>
 
+***
 
 # 28.11.2017
 
