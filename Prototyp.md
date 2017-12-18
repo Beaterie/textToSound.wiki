@@ -37,11 +37,11 @@
 
 ***
 
-2. Außerdem aus dem Tier-Lexikon, übernommen als Übergabeparameter zur Erzeugung des jeweiligen, musikalischen Themas:
+2. Außerdem aus dem Tier/Berufe-Lexikon, übernommen als Übergabeparameter zur Erzeugung des jeweiligen, musikalischen Themas:
 <table>
  <tr>
-  <th>Tier</th>
-  <th>Größe (0-10)</th>
+  <th>Tier/Beruf</th>
+  <th>Größe/Alter (0-10)</th>
   <th>Charakter (0=Gut, 1=Böse)</th>
  </tr>
  <tr>
