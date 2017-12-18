@@ -1,6 +1,8 @@
 # neuer Prototyp
 
-* Emotionsdetektion über gesamten Text. Ausgabe pro Sektion 
+* Emotionsdetektion über gesamten Text.
+
+Gewonnene Parameter:
 
 <table>
  <tr>
