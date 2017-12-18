@@ -8,7 +8,7 @@ Gewonnene Parameter:
  <tr>
   <th>Sektion</th>
   <th>Emotionsvektor mit Summen (Anger, Anticipation, Disgust, Fear, Joy, Sadness, Surprise, Trust, Positiv, Negativ)</th>
-  <th>Umgebungsvektor mit Booleans (..) </th>
+  <th>Umgebungsvektor mit Booleans (Regen, Fluss, Büsche, Donner, ...) </th>
   <th>Tier A, Anzahl an Erwähnungen</th>
   <th>Tier B, Anzahl an Erwähnungen</th>
   <th>Tier C, Anzahl an Erwähnungen</th>
