@@ -14,32 +14,20 @@
   <td>Recherche Gefühlserkennung (Skalen statt Booleans) und Namenserkennung. Einbindung der Classifier-Funktionalität in das System (Namenoutput wie Tieroutput)</td>
  </tr>
  <tr>
-  <td>18.01.2018</td>
-  <td>blubb</td>
-  <td>blubb</td>
-  <td>blubb</td>
+  <td>bis zum 25.01.2018</td>
+  <td>Erstellung und Implementierung eines Algorithmus', der die Tiermelodien in den einzelnen Sektionen neu verarbeitet.</td>
+  <td>Erstellung und Implementierung eines Algorithmus', der die Tiermelodien in den einzelnen Sektionen neu verarbeitet.</td>
+  <td>Erstellung und Implementierung eines Algorithmus', der die Tiermelodien in den einzelnen Sektionen neu verarbeitet.</td>
  </tr>
  <tr>
-  <td>25.01.2018</td>
-  <td>blubb</td>
-  <td>blubb</td>
-  <td>blubb</td>
- </tr>
- <tr>
-  <td>01.02.2018</td>
+  <td>bis zum 01.02.2018</td>
   <td>volles System abgeschlossen</td>
   <td>volles System abgeschlossen</td>
   <td>volles System abgeschlossen</td>
  </tr>
  <tr>
-  <td>08.02.2018</td>
+  <td>bis zum 15.02.2018</td>
   <td>Puffer für Optimierung/Kommentierung/Dokumentation</td>
-  <td>Puffer</td>
-  <td>Puffer</td>
- </tr>
- <tr>
-  <td>15.02.2018</td>
-  <td>Puffer</td>
   <td>Puffer</td>
   <td>Puffer</td>
  </tr>
