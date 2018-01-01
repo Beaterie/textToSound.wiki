@@ -27,7 +27,7 @@
  </tr>
  <tr>
   <td>bis zum 15.02.2018</td>
-  <td>Puffer für Optimierung/Kommentierung/Dokumentation</td>
+  <td>Puffer für Optimierung/ Kommentierung/ Dokumentation</td>
   <td>Puffer</td>
   <td>Puffer</td>
  </tr>
